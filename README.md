@@ -10,11 +10,12 @@ This project contains source code and supporting files for a serverless applicat
 The application uses several AWS resources, including Lambda functions and an API Gateway API. These resources are defined in the `template.yaml` file in this project. You can update the template to add AWS resources through the same deployment process that updates your application code.
 
 ## Manual (SDK) Instrumentation
-Configure OpenTelemetry within your Python application code [app.py](hello_world/app.py) to initialize the tracer, exporter, and any desired instrumentation. The 
+Configure OpenTelemetry within your Python application code [app.py](hello_world/app.py) to initialize the tracer, exporter, and any desired instrumentation. 
 
 ## Auto instrumentation with ADOT Layer
 AWS Lambda functions deployed as container images do not directly support the addition of Lambda layers in the same way that .zip file deployments do.
 When using container images, you are responsible for packaging all necessary runtimes and dependencies as part of the container image during the build process. This means that the functionality typically provided by layers must be incorporated directly into your Dockerfile. [See working for lambda layers in container images](https://aws.amazon.com/blogs/compute/working-with-lambda-layers-and-extensions-in-container-images/)
+If you include the layer in your docker image, then you do not need to manually initialize instrumentation in your lambda function code.
 
 ## Deploy the sample application
 
