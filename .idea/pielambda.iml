@@ -21,7 +21,7 @@
                   <option value="AUTO_EXPAND" />
                 </list>
               </option>
-              <option name="repoUri" value="669383614688.dkr.ecr.us-east-1.amazonaws.com/pie" />
+              <option name="repoUri" value="669383614688.dkr.ecr.us-east-1.amazonaws.com/pielambda858c99a9/helloworldfunction19d43fc4repo" />
               <option name="stackName" value="piestack" />
               <option name="tags">
                 <map />

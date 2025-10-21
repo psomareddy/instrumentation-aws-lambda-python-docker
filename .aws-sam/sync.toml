@@ -2,6 +2,8 @@
 
 [sync_state]
 dependency_layer = false
-latest_infra_sync_time = "2025-10-20T02:27:04.077814+00:00"
+latest_infra_sync_time = "2025-10-21T01:44:22.375229+00:00"
 
-[resource_sync_states]
+[resource_sync_states."ImageFunctionSyncFlow:HelloWorldFunction"]
+hash = "sha256:7cd4ddb21b79bbd5a9e7f21bc86da542db3c9883c49b7ad9db743b1263da1670"
+sync_time = "2025-10-21T01:59:18.342937+00:00"

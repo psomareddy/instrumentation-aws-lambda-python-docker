@@ -5,7 +5,7 @@ from opentelemetry.instrumentation.aws_lambda import AwsLambdaInstrumentor
 from opentelemetry import trace
 from opentelemetry.sdk.resources import Resource
 from opentelemetry.sdk.trace import TracerProvider
-from opentelemetry.sdk.trace.export import SimpleSpanProcessor
+from opentelemetry.sdk.trace.export import BatchSpanProcessor
 from opentelemetry.exporter.otlp.proto.http.trace_exporter import OTLPSpanExporter
 
 logger = logging.getLogger()
@@ -19,7 +19,7 @@ tracer_provider = TracerProvider(resource=resource)
 
 # Add a span processor with an OTLP exporter
 tracer_provider.add_span_processor(
-    SimpleSpanProcessor(
+    BatchSpanProcessor(
         OTLPSpanExporter()
     )
 )
